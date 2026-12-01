@@ -19,7 +19,9 @@ class DeviceModelResource extends Resource
 {
     protected static ?string $model = DeviceModel::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedCube;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedDevicePhoneMobile;
+
+    protected static ?int $navigationSort = 3;
 
     protected static ?string $recordTitleAttribute = 'name';
 
@@ -36,6 +38,11 @@ class DeviceModelResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.device_models.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.catalog');
     }
 
     public static function shouldRegisterNavigation(): bool

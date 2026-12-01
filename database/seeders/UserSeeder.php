@@ -20,22 +20,22 @@ class UserSeeder extends Seeder
 
         $users = [
             // الإدارة
-            ['name' => 'م. محمود محمد ', 'email' => 'manager@workshop.test', 'role' => User::ROLE_MANAGER],
-            ['name' => 'احمد السيد', 'email' => 'admin@workshop.test', 'role' => User::ROLE_MANAGER],
+            ['name' => 'م. محمود محمد ', 'email' => 'manager@workshop.com', 'role' => User::ROLE_MANAGER],
+            ['name' => 'احمد السيد', 'email' => 'admin@workshop.com', 'role' => User::ROLE_MANAGER],
             // الاستقبال والكاشير
-            ['name' => 'أحمد سمير', 'email' => 'reception1@workshop.test', 'role' => User::ROLE_STAFF],
-            ['name' => 'كريم عادل', 'email' => 'reception2@workshop.test', 'role' => User::ROLE_STAFF],
-            ['name' => 'سارة محمود', 'email' => 'cashier@workshop.test', 'role' => User::ROLE_STAFF],
-            ['name' => 'نهى إبراهيم', 'email' => 'support@workshop.test', 'role' => User::ROLE_STAFF],
+            ['name' => 'أحمد سمير', 'email' => 'reception1@workshop.com', 'role' => User::ROLE_STAFF],
+            ['name' => 'كريم عادل', 'email' => 'reception2@workshop.com', 'role' => User::ROLE_STAFF],
+            ['name' => 'سارة محمود', 'email' => 'cashier@workshop.com', 'role' => User::ROLE_STAFF],
+            ['name' => 'نهى إبراهيم', 'email' => 'support@workshop.com', 'role' => User::ROLE_STAFF],
             // الفنيين — كل واحد متخصص في حاجة
-            ['name' => 'الأسطى رمضان حسني', 'email' => 'tech.ramadan@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'الأسطى سيد عبد الله', 'email' => 'tech.sayed@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'مصطفى كامل', 'email' => 'tech.mostafa@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'حمادة الشحات', 'email' => 'tech.hamada@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'وليد فتحي', 'email' => 'tech.walid@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'إسلام جمال', 'email' => 'tech.islam@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'رضا محمد', 'email' => 'tech.reda@workshop.test', 'role' => User::ROLE_TECHNICIAN],
-            ['name' => 'هاني عزت', 'email' => 'tech.hany@workshop.test', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'الأسطى رمضان حسني', 'email' => 'tech.ramadan@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'الأسطى سيد عبد الله', 'email' => 'tech.sayed@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'مصطفى كامل', 'email' => 'tech.mostafa@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'حمادة الشحات', 'email' => 'tech.hamada@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'وليد فتحي', 'email' => 'tech.walid@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'إسلام جمال', 'email' => 'tech.islam@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'رضا محمد', 'email' => 'tech.reda@workshop.com', 'role' => User::ROLE_TECHNICIAN],
+            ['name' => 'هاني عزت', 'email' => 'tech.hany@workshop.com', 'role' => User::ROLE_TECHNICIAN],
         ];
 
         foreach ($users as $data) {

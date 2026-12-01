@@ -31,7 +31,6 @@ function roleAccessPermissions(): array
         'ViewAny:Problem', 'View:Problem', 'Create:Problem', 'Update:Problem',
         'ViewAny:User', 'View:User',
         'ViewAny:Role', 'View:Role',
-        'View:RepairOrdersBoard',
         'View:TodayOverviewWidget', 'View:LowStockPartsWidget', 'View:TechniciansWorkloadWidget',
     ];
 }

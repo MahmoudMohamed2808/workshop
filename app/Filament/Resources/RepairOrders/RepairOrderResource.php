@@ -31,7 +31,9 @@ class RepairOrderResource extends Resource
 {
     protected static ?string $model = RepairOrder::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedWrenchScrewdriver;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedClipboardDocumentList;
+
+    protected static ?int $navigationSort = 2;
 
     protected static ?string $recordTitleAttribute = 'order_number';
 
@@ -48,6 +50,11 @@ class RepairOrderResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.repair_orders.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.operations');
     }
 
     public static function form(Schema $schema): Schema

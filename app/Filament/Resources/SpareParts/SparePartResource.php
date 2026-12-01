@@ -21,6 +21,8 @@ class SparePartResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedCube;
 
+    protected static ?int $navigationSort = 1;
+
     protected static ?string $recordTitleAttribute = 'name';
 
     public static function getModelLabel(): string
@@ -36,6 +38,11 @@ class SparePartResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.spare_parts.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.stock_team');
     }
 
     public static function form(Schema $schema): Schema

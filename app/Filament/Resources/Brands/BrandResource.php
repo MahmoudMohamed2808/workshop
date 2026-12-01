@@ -22,6 +22,8 @@ class BrandResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBookmark;
 
+    protected static ?int $navigationSort = 2;
+
     protected static ?string $recordTitleAttribute = 'name';
 
     public static function getModelLabel(): string
@@ -37,6 +39,11 @@ class BrandResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.brands.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.catalog');
     }
 
     public static function form(Schema $schema): Schema

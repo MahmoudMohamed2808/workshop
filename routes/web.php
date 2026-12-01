@@ -12,4 +12,4 @@ Route::middleware(['auth', 'verified'])->group(function () {
         ->name('repair-orders.sale-print');
 });
 
-require __DIR__.'/settings.php';
+require __DIR__ . '/settings.php';

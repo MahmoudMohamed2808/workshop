@@ -99,7 +99,6 @@ class RoleSeeder extends Seeder
             'ViewAny:DeviceType', 'View:DeviceType', 'Create:DeviceType', 'Update:DeviceType',
             'ViewAny:Problem', 'View:Problem', 'Create:Problem', 'Update:Problem',
             // الصفحات والودجتس.
-            'View:RepairOrdersBoard',
             'View:TodayOverviewWidget', 'View:LowStockPartsWidget', 'View:TechniciansWorkloadWidget',
         ];
     }
@@ -118,8 +117,6 @@ class RoleSeeder extends Seeder
             'ViewAny:Brand', 'View:Brand',
             'ViewAny:DeviceModel', 'View:DeviceModel',
             'ViewAny:DeviceType', 'View:DeviceType',
-            // لوحة المتابعة (تظهر أوامره فقط).
-            'View:RepairOrdersBoard',
         ];
     }
 

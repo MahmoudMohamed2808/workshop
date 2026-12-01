@@ -23,26 +23,24 @@
                 <nav class="flex items-center justify-end gap-4">
                     @auth
                         <a
-                            href="{{ route('dashboard') }}"
+                            href="{{ route('filament.admin.pages.dashboard') }}"
                             class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-normal"
                         >
-                            Dashboard
+                             {{ __('home.nav.dashboard') }}
                         </a>
+                        <form class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-norma" action="{{ route('filament.admin.auth.logout') }}" method="post">
+                            @csrf
+                            <button type="submit">{{__('home.nav.logout')  }}</button>
+                        </form>
                     @else
                         <a
-                            href="{{ route('login') }}"
+                            href="{{ route('filament.admin.auth.login') }}"
                             class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] text-[#1b1b18] border border-transparent hover:border-[#19140035] dark:hover:border-[#3E3E3A] rounded-sm text-sm leading-normal"
                         >
-                            Log in
+                              {{ __('home.nav.login') }}
                         </a>
 
-                        @if (Route::has('register'))
-                            <a
-                                href="{{ route('register') }}"
-                                class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-normal">
-                                Register
-                            </a>
-                        @endif
+                      
                     @endauth
                 </nav>
             @endif
@@ -195,7 +193,8 @@
             </main>
         </div>
 
-        @if (Route::has('login'))
+        @if (Route::has('filament.admin.auth.login'))
+           {{ __('home.nav.login') }}
             <div class="h-14.5 hidden lg:block"></div>
         @endif
     </body>

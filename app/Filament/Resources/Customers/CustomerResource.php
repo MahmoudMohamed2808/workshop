@@ -30,6 +30,8 @@ class CustomerResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedUsers;
 
+    protected static ?int $navigationSort = 3;
+
     protected static ?string $recordTitleAttribute = 'name';
 
     public static function getModelLabel(): string
@@ -45,6 +47,11 @@ class CustomerResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.customers.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.operations');
     }
 
     public static function form(Schema $schema): Schema

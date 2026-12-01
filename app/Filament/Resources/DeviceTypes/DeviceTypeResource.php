@@ -22,6 +22,8 @@ class DeviceTypeResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedTag;
 
+    protected static ?int $navigationSort = 1;
+
     protected static ?string $recordTitleAttribute = 'name';
 
     public static function getModelLabel(): string
@@ -37,6 +39,11 @@ class DeviceTypeResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.device_types.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.catalog');
     }
 
     public static function form(Schema $schema): Schema

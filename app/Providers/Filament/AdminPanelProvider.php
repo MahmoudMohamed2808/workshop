@@ -8,6 +8,7 @@ use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
+use Filament\Navigation\NavigationGroup;
 use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
@@ -30,9 +31,13 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->spa()
             ->login()
-            ->registration()
             ->colors([
-                'primary' => Color::Amber,
+                'primary'   => Color::Blue,
+                'gray'      => Color::Slate,
+                'success'   => Color::Emerald,
+                'danger'    => Color::Rose,
+                'warning'   => Color::Amber,
+                'info'      => Color::Cyan,
             ])
             ->plugin(FilamentShieldPlugin::make())
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
@@ -41,6 +46,17 @@ class AdminPanelProvider extends PanelProvider
                 Dashboard::class,
             ])
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
+            ->navigationGroups([
+                NavigationGroup::make()
+                    ->label(fn (): string => __('resources.navigation_groups.operations')),
+                NavigationGroup::make()
+                    ->label(fn (): string => __('resources.navigation_groups.stock_team')),
+                NavigationGroup::make()
+                    ->label(fn (): string => __('resources.navigation_groups.catalog')),
+                NavigationGroup::make()
+                    ->label(fn (): string => __('resources.navigation_groups.administration'))
+                    ->collapsed(),
+            ])
             ->widgets([
                 AccountWidget::class,
                 FilamentInfoWidget::class,

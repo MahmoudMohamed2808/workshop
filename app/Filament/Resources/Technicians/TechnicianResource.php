@@ -21,6 +21,8 @@ class TechnicianResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedWrenchScrewdriver;
 
+    protected static ?int $navigationSort = 2;
+
     protected static ?string $recordTitleAttribute = 'name';
 
     public const TECHNICIAN_ROLE = User::ROLE_TECHNICIAN;
@@ -44,6 +46,11 @@ class TechnicianResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.technicians.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.stock_team');
     }
 
     public static function form(Schema $schema): Schema

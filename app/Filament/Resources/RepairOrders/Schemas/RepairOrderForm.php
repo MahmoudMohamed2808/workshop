@@ -167,12 +167,12 @@ class RepairOrderForm
                             ->label(__('resources.repair_orders.form.technician_diagnosis'))
                             ->rows(3)
                             ->columnSpanFull(),
-                        TextInput::make('labor_cost')
-                            ->label(__('resources.repair_orders.form.labor_cost'))
-                            ->numeric()
-                            ->minValue(0)
-                            ->default(0)
-                            ->live(),
+                        // TextInput::make('labor_cost')
+                        //     ->label(__('resources.repair_orders.form.labor_cost'))
+                        //     ->numeric()
+                        //     ->minValue(0)
+                        //     ->default(0)
+                        //     ->live(),
                         TextInput::make('additional_cost')
                             ->label(__('resources.repair_orders.form.additional_cost'))
                             ->numeric()

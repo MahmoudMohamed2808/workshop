@@ -1,6 +1,13 @@
 <?php
 
 return [
+    'navigation_groups' => [
+        'operations' => 'التشغيل اليومي',
+        'stock_team' => 'المخزون والفريق',
+        'catalog' => 'كتالوج الأجهزة والأعطال',
+        'administration' => 'الإدارة والصلاحيات',
+    ],
+
     'users' => [
         'label' => 'مستخدم',
         'plural' => 'المستخدمون',
@@ -24,7 +31,7 @@ return [
             'created_at' => 'تاريخ الإضافة',
             'empty_heading' => 'لا يوجد مستخدمون بعد',
             'empty_description' => 'أضف أول مستخدم لبدء إدارة الفريق.',
-            'role' => 'الدور '
+            'role' => 'الدور ',
         ],
     ],
 
@@ -273,7 +280,7 @@ return [
             'name' => 'اسم العطل',
             'description' => 'الوصف',
             'cost_min' => 'أقل تكلفة',
-            'cost_max' => 'أعلى تكلفة',
+            'cost_max' => ' اعلي تكلفة',
             'tags' => 'الوسوم',
             'tags_placeholder' => 'اختر وسومًا أو أنشئ جديدًا',
             'is_active' => 'مفعّل',
@@ -422,7 +429,7 @@ return [
             'technician_placeholder' => 'اختر الفني',
             'technician_diagnosis' => 'تشخيص الفني',
             'labor_cost' => 'تكلفة العمل',
-            'additional_cost' => 'تكاليف إضافية',
+            'additional_cost' => 'تكلفة إضافية',
             'discount' => 'خصم',
             'total_cost' => 'التكلفة الإجمالية',
             'estimated_completion_date' => 'تاريخ الإنجاز المتوقع',
@@ -444,6 +451,7 @@ return [
         ],
 
         'filters' => [
+            'workflow_stage' => 'مرحلة العمل',
             'status' => 'الحالة',
             'payment_status' => 'حالة الدفع',
             'technician' => 'الفني',
@@ -695,6 +703,44 @@ return [
                 'submit' => 'رفع',
                 'success' => 'تم رفع الصور بنجاح',
             ],
+        ],
+
+        'excel' => [
+            'actions' => 'إجراءات الإكسل',
+            'export' => 'تصدير إكسل',
+            'template' => 'قالب الاستيراد',
+            'import' => 'استيراد من إكسل',
+            'import_heading' => 'استيراد أوامر الشغل من ملف إكسل',
+            'import_hint' => 'ارفع ملف xlsx أو csv بنفس أعمدة القالب. رقم الهاتف ونوع الجهاز إجباري، ولو رقم الأمر موجود سيتم تحديثه بدل إنشاء جديد.',
+            'import_submit' => 'استيراد',
+            'file' => 'ملف الإكسل',
+            'empty' => 'لا توجد أوامر شغل للتصدير',
+            'import_done' => 'اكتمل الاستيراد',
+            'import_failed' => 'فشل الاستيراد',
+            'import_result' => 'جديد: :created — محدّث: :updated — فاشل: :failed',
+            'import_row_failed' => 'صف :row: :message',
+            'col_order_number' => 'رقم الأمر',
+            'col_customer_name' => 'اسم العميل',
+            'col_customer_phone' => 'هاتف العميل',
+            'col_device_type' => 'نوع الجهاز',
+            'col_brand' => 'الماركة',
+            'col_device_model' => 'الموديل',
+            'col_serial' => 'السيريال',
+            'col_condition' => 'حالة الجهاز',
+            'col_accessories' => 'الملحقات',
+            'col_complaint' => 'شكوى العميل',
+            'col_technician' => 'الفني',
+            'col_status' => 'الحالة',
+            'col_estimated_date' => 'تاريخ الإنجاز المتوقع',
+            'col_additional_cost' => 'تكلفة إضافية',
+            'col_discount' => 'خصم',
+            'col_total' => 'الإجمالي',
+            'col_diagnosis' => 'تشخيص الفني',
+            'col_created_at' => 'تاريخ الاستلام',
+            'err_phone_required' => 'رقم هاتف العميل مطلوب',
+            'err_device_type_required' => 'نوع الجهاز مطلوب',
+            'err_customer_name_required' => 'اسم العميل مطلوب مع رقم الهاتف الجديد :phone',
+            'err_invalid_status' => 'حالة غير صالحة: :status',
         ],
     ],
 ];

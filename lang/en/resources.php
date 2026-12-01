@@ -1,6 +1,13 @@
 <?php
 
 return [
+    'navigation_groups' => [
+        'operations' => 'Daily operations',
+        'stock_team' => 'Stock & team',
+        'catalog' => 'Devices & faults catalog',
+        'administration' => 'Administration & roles',
+    ],
+
     'users' => [
         'label' => 'User',
         'plural' => 'Users',
@@ -443,6 +450,7 @@ return [
         ],
 
         'filters' => [
+            'workflow_stage' => 'Workflow stage',
             'status' => 'Status',
             'payment_status' => 'Payment status',
             'technician' => 'Technician',
@@ -694,6 +702,43 @@ return [
                 'submit' => 'Upload',
                 'success' => 'Photos uploaded successfully',
             ],
+        ],
+
+        'excel' => [
+            'export' => 'Export Excel',
+            'template' => 'Import template',
+            'import' => 'Import from Excel',
+            'import_heading' => 'Import repair orders from an Excel file',
+            'import_hint' => 'Upload an xlsx or csv file with the same columns as the template. Customer phone and device type are required; an existing order number will be updated instead of created.',
+            'import_submit' => 'Import',
+            'file' => 'Excel file',
+            'empty' => 'No repair orders to export',
+            'import_done' => 'Import completed',
+            'import_failed' => 'Import failed',
+            'import_result' => 'Created: :created — Updated: :updated — Failed: :failed',
+            'import_row_failed' => 'Row :row: :message',
+            'col_order_number' => 'order_number',
+            'col_customer_name' => 'customer_name',
+            'col_customer_phone' => 'customer_phone',
+            'col_device_type' => 'device_type',
+            'col_brand' => 'brand',
+            'col_device_model' => 'device_model',
+            'col_serial' => 'serial_number',
+            'col_condition' => 'device_condition',
+            'col_accessories' => 'accessories',
+            'col_complaint' => 'customer_complaint',
+            'col_technician' => 'technician',
+            'col_status' => 'status',
+            'col_estimated_date' => 'estimated_completion_date',
+            'col_additional_cost' => 'additional_cost',
+            'col_discount' => 'discount',
+            'col_total' => 'total_cost',
+            'col_diagnosis' => 'technician_diagnosis',
+            'col_created_at' => 'created_at',
+            'err_phone_required' => 'Customer phone is required',
+            'err_device_type_required' => 'Device type is required',
+            'err_customer_name_required' => 'Customer name is required for new phone :phone',
+            'err_invalid_status' => 'Invalid status: :status',
         ],
     ],
 ];

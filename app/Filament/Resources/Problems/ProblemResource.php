@@ -18,7 +18,9 @@ class ProblemResource extends Resource
 {
     protected static ?string $model = Problem::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedWrenchScrewdriver;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedExclamationTriangle;
+
+    protected static ?int $navigationSort = 4;
 
     protected static ?string $recordTitleAttribute = 'name';
 
@@ -35,6 +37,11 @@ class ProblemResource extends Resource
     public static function getNavigationLabel(): string
     {
         return __('resources.problems.navigation');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('resources.navigation_groups.catalog');
     }
 
     public static function form(Schema $schema): Schema
